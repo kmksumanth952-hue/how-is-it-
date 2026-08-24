@@ -1,0 +1,10 @@
+{
+  "name": "FitMatch AI",
+  "description": "AI-powered wardrobe styling and outfit matching application that analyzes clothes and recommends curated outfits with match scores and styling insights.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
